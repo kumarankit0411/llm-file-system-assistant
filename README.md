@@ -13,7 +13,7 @@ The project has two layers:
 
 ## Demo
 
-> **Demo video:** `<paste your YouTube / Drive / Colab link here>`
+> **Demo video:** https://www.loom.com/share/73d189fb39a846ec9c6414aaf3707316
 
 ---
 
