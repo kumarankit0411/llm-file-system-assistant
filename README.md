@@ -450,33 +450,6 @@ The agent-loop tests use a fake client, so they never call a real provider.
 
 ---
 
-## Google Colab
-
-Colab credits are compute credits, not LLM API credits. You still need a
-provider key. Store it in **Colab Secrets**, not in a notebook cell.
-
-```python
-from google.colab import userdata
-import os
-
-os.environ["LLM_PROVIDER"] = "openrouter"
-os.environ["OPENROUTER_API_KEY"] = userdata.get("OPENROUTER_API_KEY")
-os.environ["LLM_MODEL"] = "openai/gpt-4o-mini"
-
-%cd /content/llm-file-system-assistant
-!pip install -q -r requirements-dev.txt
-!python -m pytest -q
-!python llm_file_assistant.py "Find resumes mentioning Python experience"
-```
-
-`load_dotenv()` does not overwrite existing environment variables, so values
-set in the notebook take precedence over `.env`.
-
-Colab resets its filesystem when the runtime disconnects. Keep the project in
-Google Drive or re-clone it for each new session.
-
----
-
 ## Troubleshooting
 
 | Symptom | Likely cause | Fix |
