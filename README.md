@@ -487,4 +487,4 @@ The agent-loop tests use a fake client, so they never call a real provider.
 - [x] `README.md`
 - [x] `.env.example`
 - [x] `.gitignore`
-- [ ] Record and link the 2–3 minute demo video
+- [x] Record and link the 2–3 minute demo video
