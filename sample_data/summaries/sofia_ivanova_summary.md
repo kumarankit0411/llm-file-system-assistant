@@ -1,0 +1,1 @@
+Sofia Ivanova is a Lead Java Backend Engineer with 9 years of experience in financial systems, focusing on mentoring and building high-throughput applications.

@@ -1,0 +1,1 @@
+David Kim is a Machine Learning Engineer with 6 years of experience in production models, specializing in retrieval-augmented generation and low-latency inference.

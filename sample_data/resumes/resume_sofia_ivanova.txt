@@ -1,0 +1,25 @@
+SOFIA IVANOVA
+Lead Java Backend Engineer
+Chicago, IL | sofia.ivanova@example.com | (312) 555-0170 | linkedin.com/in/sofiaivanova
+
+PROFESSIONAL SUMMARY
+Backend engineer with 9 years of experience building high-throughput financial systems in Java. Leads small teams and enjoys mentoring. Also writes Python automation scripts for release and data tasks.
+
+CORE SKILLS
+Java, Spring Boot, Kafka, PostgreSQL, AWS, Docker, Kubernetes, Microservices, JUnit, Python automation
+
+EXPERIENCE
+Lead Java Engineer | PayFlow | 2019 - Present
+- Led a team of six engineers rebuilding the payments ledger on Kafka.
+- Designed idempotent consumers that eliminated duplicate settlement events.
+- Introduced contract tests and a shared JUnit test harness.
+
+Senior Java Developer | CoreBank | 2015 - 2019
+- Built Spring Boot services for account transfers and reconciliation.
+- Migrated batch jobs from a legacy scheduler to Kubernetes CronJobs.
+
+EDUCATION
+- M.S. Software Engineering, Sofia University, 2014
+
+CERTIFICATIONS
+- Oracle Certified Professional: Java SE 11 Developer

@@ -1,0 +1,1 @@
+Ana Torres is a Frontend Engineer with 4 years of experience specializing in React and TypeScript, focusing on building accessible user interfaces.

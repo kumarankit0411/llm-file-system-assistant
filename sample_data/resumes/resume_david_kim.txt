@@ -1,0 +1,26 @@
+DAVID KIM
+Machine Learning Engineer
+San Jose, CA | david.kim@example.com | (408) 555-0119 | github.com/davidkim
+
+PROFESSIONAL SUMMARY
+Machine learning engineer with 6 years of experience shipping models to production. Recent work focuses on retrieval-augmented generation, LLM evaluation and low-latency inference.
+
+CORE SKILLS
+Python, PyTorch, LLMs, RAG, LangChain, Hugging Face, pgvector, Pinecone, FastAPI, Docker, AWS
+
+EXPERIENCE
+Machine Learning Engineer | Quill AI | 2021 - Present
+- Built a RAG assistant over 200,000 internal documents with citation support.
+- Created an evaluation harness that caught regressions before release.
+- Reduced inference latency by 30% through batching and caching.
+
+Machine Learning Engineer | SignalWorks | 2019 - 2021
+- Trained recommendation models with PyTorch and deployed them behind FastAPI.
+- Built feature pipelines that processed 50 million events per week.
+
+EDUCATION
+- M.S. Computer Science, Georgia Institute of Technology, 2019
+- B.S. Computer Science, KAIST, 2017
+
+CERTIFICATIONS
+- AWS Certified Machine Learning - Specialty

@@ -1,0 +1,1 @@
+Priya Sharma is a Data Scientist with 5 years of experience in predictive modeling and data pipelines, specializing in Python and A/B testing.
